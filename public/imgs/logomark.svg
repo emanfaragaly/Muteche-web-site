@@ -1,0 +1,15 @@
+<svg width="37" height="31" viewBox="0 0 37 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="15.7679" cy="2.91549" r="2.14262" transform="rotate(-90 15.7679 2.91549)" fill="#00C9FF"/>
+<circle cx="21.232" cy="2.91549" r="2.14262" transform="rotate(-90 21.232 2.91549)" fill="#00C9FF"/>
+<path d="M3.40064 6.34375L7.72759 7.15505L4.96708 12.9694L7.72759 20.4063L3.40064 21.2176L0.640137 12.9694L3.40064 6.34375Z" fill="#252B37"/>
+<path d="M7.90796 7.13281H29.092V20.3841L24.8552 26.3787V11.4147H20.7085V21.9616H18.545H16.3816V11.4147H12.1448V26.3787L7.90796 20.3841V7.13281Z" fill="url(#paint0_linear_10788_5903)"/>
+<circle cx="18.4999" cy="28.1815" r="1.80289" transform="rotate(-90 18.4999 28.1815)" fill="#00C9FF"/>
+<path d="M33.5991 6.34375L29.2722 7.15505L32.0327 12.9694L29.2722 20.4063L33.5991 21.2176L36.3596 12.9694L33.5991 6.34375Z" fill="#252B37"/>
+<defs>
+<linearGradient id="paint0_linear_10788_5903" x1="7.90796" y1="8.26112" x2="26.7482" y2="23.7194" gradientUnits="userSpaceOnUse">
+<stop offset="0.346057" stop-color="#00C9FF"/>
+<stop offset="0.502485" stop-color="#00A1CC"/>
+<stop offset="1" stop-color="#007999"/>
+</linearGradient>
+</defs>
+</svg>
