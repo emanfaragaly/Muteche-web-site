@@ -6,11 +6,8 @@
   background-size: cover;
 }
 .hero-section .container {
-  width: 100%;
-}
-.hero-section .hero-content {
   padding-top: 176px;
-  max-width: 722px;
+  width: 100%;
 }
 .hero-title {
   line-height: 90px;
