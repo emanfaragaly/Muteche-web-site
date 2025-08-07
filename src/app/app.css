@@ -1,0 +1,26 @@
+.navbar {
+  width: 100%;
+}
+.navbar .container {
+  border-radius: 50px;
+  background: var(--bg-navbar);
+  padding: 18px 32px;
+  min-height: 80px;
+  margin-top: 32px;
+}
+.navbar-nav {
+  gap: 20px;
+}
+.main-btn {
+  border-radius: 25px;
+  border: 1px solid var(--bg-btn);
+  background: var(--bg-btn);
+  box-shadow: 0 1px 2px 0 var(--shadow);
+  min-width: 224px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+.navbar-toggler:focus {
+  border-color: var(--default-white);
+  box-shadow: none;
+}
