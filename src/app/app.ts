@@ -1,10 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterModule } from '@angular/router';
+import { RouterModule, RouterOutlet } from '@angular/router';
+import { Header } from '../share/header/header';
+import { Footer } from '../share/footer/footer';
 
 @Component({
   selector: 'app-root',
   standalone:true,
-  imports: [RouterModule],
+  imports: [RouterOutlet, Header,Footer],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

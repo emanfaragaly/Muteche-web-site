@@ -23,9 +23,22 @@
   font-size: 36px;
   padding-bottom: 32px;
 }
-.book-btn {
+.hero-links .book-btn {
   min-width: 262px;
   padding: 11px 20px;
+  color: var(--default-white);
+  transition: all linear 0.2s;
+}
+.book-btn svg {
+  stroke: var(--default-white);
+}
+
+.book-btn:hover svg {
+  stroke: var(--title-special);
+}
+.hero-links .book-btn:hover {
+  color: var(--title-special);
+  background: var(--default-white);
 }
 .start-btn {
   min-width: 216px;
@@ -34,6 +47,11 @@
   border: 1px solid var(--start-btn);
   background: var(--start-btn);
   color: var(--color-butn);
+  transition: all linear 0.2s;
+}
+.start-btn:hover {
+  background: var(--color-butn);
+  color: var(--start-btn);
 }
 .search-pos {
   right: 57px;
