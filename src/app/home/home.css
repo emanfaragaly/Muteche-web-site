@@ -1,18 +1,20 @@
+/*----------------- hero section ------------------*/
 .hero-section {
   min-height: 100vh;
   background-image: url("/assets/imgs/bg-hero.svg");
   background-repeat: no-repeat;
   background-position: top;
   background-size: cover;
+  position: relative;
 }
 .hero-section .container {
   padding-top: 176px;
-  width: 100%;
+  padding-bottom: 152px;
 }
 .hero-title {
-  line-height: 90px;
+  line-height:90px;
   letter-spacing: -1.44px;
-  font-size: 72px;
+  font-size: 4.5rem;
 }
 .special-hero-title {
   color: var(--title-special);
@@ -20,7 +22,7 @@
 .hero-desc {
   line-height: 44px;
   letter-spacing: -0.72px;
-  font-size: 36px;
+  font-size:2.25rem;
   padding-bottom: 32px;
 }
 .hero-links .book-btn {
@@ -28,11 +30,12 @@
   padding: 11px 20px;
   color: var(--default-white);
   transition: all linear 0.2s;
+  line-height: 24px;
+  align-items: center;
 }
 .book-btn svg {
   stroke: var(--default-white);
 }
-
 .book-btn:hover svg {
   stroke: var(--title-special);
 }
@@ -48,12 +51,138 @@
   background: var(--start-btn);
   color: var(--color-butn);
   transition: all linear 0.2s;
+  line-height: 24px;
 }
 .start-btn:hover {
   background: var(--color-butn);
   color: var(--start-btn);
 }
 .search-pos {
-  right: 57px;
+  right: 145px;
   bottom: 218px;
+}
+/*--------------------- built solutions section --------------------*/
+.built-solutions {
+  padding-top: 48px;
+  padding-bottom:48px;
+  background-image: url("/assets/imgs/built-bg.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: var(--built-bg);
+  background-blend-mode: multiply;
+}
+.built-title {
+  line-height: 32px;
+  font-size: 1.5rem;
+}
+.built-solutions .row {
+  padding-left: 32px;
+  padding-right: 32px;
+  gap: 40px;
+}
+.built-solutions .row img{
+  transition: all linear 0.2s;
+}
+.built-solutions .row img:hover{
+  transform: scale(1.09);
+}
+/*--------------------------- about mutchen --------------------*/
+.about {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  position: relative;
+  width: 100%;
+}
+.bg-position {
+  position: absolute;
+  left:24.736px;
+  top: 16.08px;
+  z-index: -1;
+}
+.img-about-mutche {
+  min-height: 100%;
+}
+.img-about-mutchen img {
+  max-width: 100%;
+  height: 402px;
+  display: block;
+}
+.d-btn-none{
+  display: none;
+}
+.content-about-mutchen {
+  padding-left:32px;
+  padding-right:32px;
+}
+.first-title-about {
+  color: var(--bg-btn);
+  line-height: 24px;
+  font-size: 1rem;
+}
+.second-title-about {
+  font-size: 2.25rem;
+  color: var(--built-title);
+  line-height:2.75rem;
+  letter-spacing: -0.72px;
+}
+.second-title-about span {
+  color: var(--title-special);
+}
+.desc-about,
+.item-about-list {
+  line-height:30px;
+  font-size: 1.25rem;
+}
+.discover-btn {
+  min-width:176px;
+  border-radius: 25px;
+  border: 1px solid var(--bg-btn);
+  background: var(--bg-btn);
+  box-shadow: 0 1px 2px 0 var(--shadow);
+  line-height: 24px;
+  padding:9px 18px;
+  transition: all linear 0.2s;
+}
+.discover-btn svg {
+  stroke: var(--default-white);
+}
+.discover-btn:hover svg {
+  stroke: var(--title-special);
+}
+.discover-btn:hover {
+  color: var(--title-special);
+  background: var(--default-white);
+}
+/*------------ phone mode ----------*/
+@media screen and (max-width:991px) {
+    html { font-size: 14px; }
+  .hero-section, .about {
+    text-align: center;
+  }
+  .list-about{
+    text-align: start;
+  }
+  .hero-links {
+    z-index: 1;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+  .built-solutions .row {
+    justify-content: center;
+    flex-direction: column;
+  }
+  .order-sma-2{
+    order: 2;
+  }
+  .order-sma-1{
+    order: 1;
+  }
+  .d-sma-inblock{
+    display: inline-block ;
+  }
+  .d-sma-none{
+    display: none;
+  }
 }

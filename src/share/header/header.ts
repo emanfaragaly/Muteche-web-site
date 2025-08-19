@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
+import { RouterLink, RouterLinkActive, RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-header',
   standalone:true,
-  imports: [RouterModule],
+  imports: [ RouterModule, RouterLinkActive,RouterLink],
   templateUrl: './header.html',
   styleUrl: './header.css'
 })

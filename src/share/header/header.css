@@ -32,7 +32,7 @@
   color: var(--default-white);
 }
 .main-btn {
-  border-radius: 25px;
+  border-radius: 25.008px;
   border: 1px solid var(--bg-btn);
   background: var(--bg-btn);
   box-shadow: 0 1px 2px 0 var(--shadow);
@@ -42,16 +42,18 @@
   color: var(--default-white);
   transition: all linear 0.2s;
 }
-
 .main-btn:hover {
   color: var(--bg-btn);
   background: var(--default-white);
 }
+.navbar-toggler {
+  border: none;
+}
 .navbar-toggler:focus {
-  border-color: var(--default-white);
   box-shadow: none;
 }
-@media screen and (max-width: 979px) {
+/*------------ phone mode -------------*/
+@media screen and (max-width: 991px) {
   .navbar-nav .dropdown {
     position: relative;
     width: 100%;
@@ -62,8 +64,13 @@
     right: 0;
     left: 90px;
   }
-
-  .navbar-nav .nav-item svg{
-     transform: rotate(270deg);
+  .navbar-nav .nav-item svg {
+    transform: rotate(270deg);
+  }
+}
+@media screen and (max-width: 574px) {
+  .navbar .container {
+    border-radius: 0;
+    margin: 0;
   }
 }

@@ -7,18 +7,30 @@
   --title-special:#0BA5EC;
   --start-btn:#F0F9FF;
   --color-butn:#026AA2;
+  --built-bg:rgb(245, 251, 255, 1.2);
+  --built-title:#181D27;
 }
+html{
+  font-size: 16px;
+}
+
 .main-btn {
   border-radius: 25px;
   border: 1px solid var(--bg-btn);
   background: var(--bg-btn);
   box-shadow: 0 1px 2px 0 var(--shadow);
 }
-
 body{
   font-family: "DM Sans", sans-serif;
 }
-
 a, .btn{
   font-family: "Inter", sans-serif;
+}
+ul{
+  list-style: none;
+}
+@media screen and (max-width: 574px) {
+  html{
+    font-size: 12px;
+  }
 }
