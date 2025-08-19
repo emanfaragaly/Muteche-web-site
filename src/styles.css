@@ -1,1 +1,24 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --bg-navbar: #065986;
+  --bg-btn: #0086c9;
+  --shadow: rgba(10, 13, 18, 0.05);
+  --default-white: #fff;
+  --title-special:#0BA5EC;
+  --start-btn:#F0F9FF;
+  --color-butn:#026AA2;
+}
+.main-btn {
+  border-radius: 25px;
+  border: 1px solid var(--bg-btn);
+  background: var(--bg-btn);
+  box-shadow: 0 1px 2px 0 var(--shadow);
+}
+
+body{
+  font-family: "DM Sans", sans-serif;
+}
+
+a, .btn{
+  font-family: "Inter", sans-serif;
+}
