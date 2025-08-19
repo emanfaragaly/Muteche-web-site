@@ -1,0 +1,115 @@
+/*------------------------- OUR SERVICES --------------------*/
+.services {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+.first-title-service {
+  line-height: 24px;
+  color: var(--bg-btn);
+}
+.second-title-service {
+  font-size: 2.25rem;
+  letter-spacing: -0.72px;
+  color: var(--built-title);
+  padding-bottom: 40px;
+}
+.services-btn {
+  min-width: 194px;
+  padding: 9px 18px;
+  color: var(--default-white);
+}
+.services-btn:hover {
+  color: var(--bg-btn);
+  background: var(--default-white);
+}
+.services-btn svg {
+  stroke: var(--default-white);
+}
+.services-btn:hover svg {
+  stroke: var(--bg-btn);
+}
+.item-services {
+  max-width: 356px;
+  border-radius: 25px;
+  min-height: 513px;
+  border: 1px solid var(--border-card);
+  background: var(--default-white);
+}
+.img-service {
+  max-width: 100%;
+  padding-bottom: 12px;
+}
+.img-service .first-img-service {
+  max-width: 100%;
+}
+.icon-srvice {
+  left: 37%;
+  bottom: -10%;
+  border-radius: 50px;
+  background: var(--default-white);
+  border-radius: 50px;
+  padding: 0.625rem;
+  max-width: 100%;
+}
+.title-content-service {
+  font-size: 1.875rem;
+  line-height: 38px;
+  z-index: 2;
+}
+.desc-content-service {
+  line-height: 30px;
+  color: var(--desc-service);
+}
+.read-more {
+  min-width: 119px;
+  line-height: 24px;
+}
+.srvices-group > *:nth-child(2) .item-services {
+  max-width: 376.819px;
+  background-color: var(--title-special);
+}
+.srvices-group > *:nth-child(2) .item-services .icon-srvice {
+  background-color: var(--title-special);
+}
+.srvices-group > *:nth-child(2) .item-services h3 {
+  color: var(--default-white);
+}
+.srvices-group > *:nth-child(2) .item-services p {
+  color: var(--default-white);
+}
+.srvices-group > *:nth-child(2) .item-services a {
+  min-width: 170px;
+  background-color: var(--bg-read);
+  color: var(--member-name);
+}
+/*----------------------------- PHONE MODE -------------------------*/
+@media screen and (max-width: 991px) {
+  /*--global--*/
+  .hero-section,
+  .about,
+  .services {
+    text-align: center;
+  }
+  .d-sma-inblock {
+    display: inline-block !important;
+  }
+  .d-sma-none {
+    display: none;
+  }
+
+  /*--OUR SERVICES--*/
+  .item-services {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .title-link {
+    justify-content: center !important;
+  }
+  .services-btn {
+    margin-top: 20px;
+  }
+  .srvices-group > *:nth-child(2) .item-services {
+    max-width: 356px;
+  }
+
+}

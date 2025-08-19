@@ -1,4 +1,4 @@
-/*----------------- hero section ------------------*/
+/*----------------- HERO SECTION ------------------*/
 .hero-section {
   min-height: 100vh;
   background-image: url("/assets/imgs/bg-hero.svg");
@@ -12,17 +12,14 @@
   padding-bottom: 152px;
 }
 .hero-title {
-  line-height:90px;
+  line-height: 90px;
   letter-spacing: -1.44px;
   font-size: 4.5rem;
-}
-.special-hero-title {
-  color: var(--title-special);
 }
 .hero-desc {
   line-height: 44px;
   letter-spacing: -0.72px;
-  font-size:2.25rem;
+  font-size: 2.25rem;
   padding-bottom: 32px;
 }
 .hero-links .book-btn {
@@ -46,12 +43,10 @@
 .start-btn {
   min-width: 216px;
   padding: 11px 20px;
-  border-radius: 25px;
+  color: var(--color-butn);
+  line-height: 24px;
   border: 1px solid var(--start-btn);
   background: var(--start-btn);
-  color: var(--color-butn);
-  transition: all linear 0.2s;
-  line-height: 24px;
 }
 .start-btn:hover {
   background: var(--color-butn);
@@ -61,10 +56,10 @@
   right: 145px;
   bottom: 218px;
 }
-/*--------------------- built solutions section --------------------*/
+/*--------------------- BUILT SOLUTIONS --------------------*/
 .built-solutions {
   padding-top: 48px;
-  padding-bottom:48px;
+  padding-bottom: 48px;
   background-image: url("/assets/imgs/built-bg.svg");
   background-repeat: no-repeat;
   background-position: center;
@@ -81,13 +76,13 @@
   padding-right: 32px;
   gap: 40px;
 }
-.built-solutions .row img{
+.built-solutions .row img {
   transition: all linear 0.2s;
 }
-.built-solutions .row img:hover{
+.built-solutions .row img:hover {
   transform: scale(1.09);
 }
-/*--------------------------- about mutchen --------------------*/
+/*--------------------------- ABOUT MUTECHEN --------------------*/
 .about {
   padding-top: 64px;
   padding-bottom: 64px;
@@ -96,7 +91,7 @@
 }
 .bg-position {
   position: absolute;
-  left:24.736px;
+  left: 24.736px;
   top: 16.08px;
   z-index: -1;
 }
@@ -108,12 +103,12 @@
   height: 402px;
   display: block;
 }
-.d-btn-none{
+.d-btn-none {
   display: none;
 }
 .content-about-mutchen {
-  padding-left:32px;
-  padding-right:32px;
+  padding-left: 32px;
+  padding-right: 32px;
 }
 .first-title-about {
   color: var(--bg-btn);
@@ -123,26 +118,18 @@
 .second-title-about {
   font-size: 2.25rem;
   color: var(--built-title);
-  line-height:2.75rem;
+  line-height: 2.75rem;
   letter-spacing: -0.72px;
-}
-.second-title-about span {
-  color: var(--title-special);
 }
 .desc-about,
 .item-about-list {
-  line-height:30px;
+  line-height: 30px;
   font-size: 1.25rem;
 }
 .discover-btn {
-  min-width:176px;
-  border-radius: 25px;
-  border: 1px solid var(--bg-btn);
-  background: var(--bg-btn);
-  box-shadow: 0 1px 2px 0 var(--shadow);
+  min-width: 176px;
   line-height: 24px;
-  padding:9px 18px;
-  transition: all linear 0.2s;
+  padding: 9px 18px;
 }
 .discover-btn svg {
   stroke: var(--default-white);
@@ -154,35 +141,88 @@
   color: var(--title-special);
   background: var(--default-white);
 }
-/*------------ phone mode ----------*/
-@media screen and (max-width:991px) {
-    html { font-size: 14px; }
-  .hero-section, .about {
+/* ------------------------- Get in touch ------------------------ */
+.in-touch {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  background-image: url("/assets/imgs/bg-project-in-mind.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.in-touch .container {
+  padding-top: 32.9px;
+  padding-bottom: 32px;
+}
+.first-title-in-touch {
+  line-height: 28px;
+  font-size: 1.125rem;
+  color: var(--title-special);
+}
+.second-title-in-touch {
+  font-size: 3rem;
+  line-height: 60px;
+  letter-spacing: -0.96px;
+}
+.in-touch-btn {
+  min-width: 130px;
+  padding: 9px 18px;
+}
+.in-touch-btn:hover {
+  color: var(--bg-btn) !important;
+  background: var(--default-white);
+}
+.first-bg {
+  top: 0;
+  left: 0;
+}
+.scond-bg {
+  right: 0;
+  top: 0;
+}
+/*----------------------------- PHONE MODE -------------------------*/
+@media screen and (max-width: 991px) {
+  /*--global--*/
+  .hero-section,
+  .about,
+  .services {
     text-align: center;
   }
-  .list-about{
-    text-align: start;
+  .d-sma-inblock {
+    display: inline-block !important;
   }
+  .d-sma-none {
+    display: none;
+  }
+  /*--hero-section--*/
   .hero-links {
-    z-index: 1;
     justify-content: center;
     flex-direction: column;
     align-items: center;
+  }
+  /*--ABOUT MUTECHEN--*/
+  .about .img-about-mutchen img {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .list-about {
+    text-align: start;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .order-sma-2 {
+    order: 2;
+  }
+  .order-sma-1 {
+    order: 1;
+  }
+  /*--BUILT SOLUTIONS--*/
+  .built-solutions .container {
+    flex-direction: column;
   }
   .built-solutions .row {
     justify-content: center;
     flex-direction: column;
   }
-  .order-sma-2{
-    order: 2;
-  }
-  .order-sma-1{
-    order: 1;
-  }
-  .d-sma-inblock{
-    display: inline-block ;
-  }
-  .d-sma-none{
-    display: none;
-  }
+
 }

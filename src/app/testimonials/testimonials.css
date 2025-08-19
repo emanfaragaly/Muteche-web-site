@@ -1,0 +1,35 @@
+/* -------------------------- TESTIMONIALS ------------------------- */
+.testimonials {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  background-image: url("/assets/imgs/map.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.first-title-test {
+  color: var(--bg-btn);
+}
+.second-title-test {
+  line-height: 44px;
+  letter-spacing: -0.72px;
+  font-size: 2.25rem;
+  color: var(--built-title);
+  padding-bottom: 40px;
+}
+.next, .previous{
+  border: none;
+  background: transparent;
+}
+.next{
+  right: 0;
+  top:82px
+}
+.previous{
+ left: 0;
+  top:82px
+}
+.test-position {
+  left: 0;
+  bottom: 0;
+}

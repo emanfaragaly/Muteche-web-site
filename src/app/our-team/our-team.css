@@ -1,0 +1,68 @@
+
+/*------------------------------- OUR TEAM ------------------------------*/
+.team {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  background-color: var(--built-bg);
+}
+.team .row {
+  padding-left: 32px;
+  padding-right: 32px;
+}
+.first-title-team {
+  font-size: 1.125rem;
+  line-height: 28px;
+  color: var(--bg-btn);
+}
+.second-title-team {
+  letter-spacing: -0.96px;
+  line-height: 60px;
+  font-size: 3rem;
+  color: var(--built-title);
+  padding-bottom: 40px;
+}
+
+.item-team {
+  gap: 2.5rem;
+}
+.img-team {
+  max-width: 100%;
+}
+.img-team img {
+  max-width: 100%;
+}
+.member-details {
+  padding: 14.24px;
+}
+.member-name {
+  line-height: 38px;
+  font-size: 1.875rem;
+  padding-bottom: 14.24px;
+  color: var(--member-name);
+}
+.member-position {
+  color: var(--desc-service);
+}
+.top-bg {
+  top: 0;
+  left: 0;
+}
+.bottom-bg {
+  bottom: 0;
+  right: 0;
+}
+/*----------------------------- PHONE MODE -------------------------*/
+@media screen and (max-width: 991px) {
+
+  /*--OUR TEAM--*/
+  .team-group > *:nth-child(odd) .item-team {
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+  }
+  .team-group > *:nth-child(even) .item-team {
+    flex-direction: row-reverse !important;
+    align-items: center;
+    justify-content: center;
+  }
+}

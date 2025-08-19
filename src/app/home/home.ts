@@ -1,13 +1,18 @@
+import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-
+import { OurServices } from '../our-services/our-services';
+import { OurTeam } from '../our-team/our-team';
+import { Testimonials } from '../testimonials/testimonials';
 
 @Component({
   selector: 'app-home',
-  standalone:true,
-  imports: [],
+  standalone: true,
+  imports: [CommonModule,OurServices,OurTeam,Testimonials],
   templateUrl: './home.html',
-  styleUrl: './home.css'
+  styleUrl: './home.css',
 })
 export class Home {
+
+
 
 }

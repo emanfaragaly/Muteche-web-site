@@ -1,4 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
+.container{
+  max-width: 1350px;
+}
+body{
+  font-family: "DM Sans", sans-serif;
+}
+a, .btn, .special{
+  font-family: "Inter", sans-serif;
+}
+ul{
+  list-style: none;
+}
 :root {
   --bg-navbar: #065986;
   --bg-btn: #0086c9;
@@ -7,11 +19,15 @@
   --title-special:#0BA5EC;
   --start-btn:#F0F9FF;
   --color-butn:#026AA2;
-  --built-bg:rgb(245, 251, 255, 1.2);
+  --built-bg: rgb(245, 251, 255, 1.2);
   --built-title:#181D27;
+  --border-card:#E9EAEB;
+  --desc-service:#535862;
+  --member-name:#026AA2;
+  --bg-read:#F0F9FF;
 }
-html{
-  font-size: 16px;
+.special-title {
+  color: var(--title-special);
 }
 
 .main-btn {
@@ -19,17 +35,11 @@ html{
   border: 1px solid var(--bg-btn);
   background: var(--bg-btn);
   box-shadow: 0 1px 2px 0 var(--shadow);
+  transition: all linear 0.2s;
 }
-body{
-  font-family: "DM Sans", sans-serif;
-}
-a, .btn{
-  font-family: "Inter", sans-serif;
-}
-ul{
-  list-style: none;
-}
-@media screen and (max-width: 574px) {
+
+/*----------------- PHONE MODE --------------*/
+@media screen and (max-width: 780px) {
   html{
     font-size: 12px;
   }

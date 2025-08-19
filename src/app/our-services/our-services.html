@@ -1,0 +1,64 @@
+<!------------------- OUR SERVICES ----------------->
+<section class="services">
+  <div class="container">
+    <!-- title -->
+    <h3 class="first-title-service fs-6 fw-semibold special">OUR SERVICES</h3>
+    <div class="title-link d-flex align-items-start justify-content-between">
+      <!-- title -->
+      <h2 class="second-title-service fw-semibold">
+        We Provide Exclusive Service<br> For
+        <span class="special-title">Your Business</span>
+      </h2>
+      <!-- link view all service -->
+      <a class="btn btn-primary main-btn services-btn fw-semibold d-sma-none" href="#"
+        >View all services
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+        >
+          <path
+            d="M4.16675 9.99996H15.8334M15.8334 9.99996L10.0001 4.16663M15.8334 9.99996L10.0001 15.8333"
+
+            stroke-width="1.67"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          /></svg></a>
+    </div>
+    <!-- services -->
+    <div class="row srvices-group align-items-center justify-content-between row-gap-4">
+      <div class="col-md-4 cards" *ngFor= "let card of cards">
+        <div class="item-services d-flex flex-column mx-auto">
+          <div class="img-service position-relative">
+            <img class="first-img-service d-block" [src]=card.img />
+            <img class="icon-srvice position-absolute" [src]=card.icon/>
+          </div>
+          <div class="content-service p-3 d-flex align-items-center flex-column gap-3 text-center">
+            <h3 class="title-content-service fw-bold ">{{card.title}}</h3>
+            <p class="desc-content-service fw-normal fs-5">{{card.description}}</p>
+            <a class="btn btn-primary main-btn read-more fs-6 fw-semibold" href="#">{{card.link}}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- link view all service -->
+    <a class="btn btn-primary main-btn services-btn fw-semibold d-none d-sma-inblock" href="#"
+        >View all services
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+        >
+          <path
+            d="M4.16675 9.99996H15.8334M15.8334 9.99996L10.0001 4.16663M15.8334 9.99996L10.0001 15.8333"
+
+            stroke-width="1.67"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+    /></svg></a>
+  </div>
+</section>

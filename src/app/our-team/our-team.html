@@ -1,0 +1,23 @@
+<!-------------------------- OUR TEAM ---------------------------->
+<section class="team position-relative">
+    <!-- titles -->
+    <h3 class="first-title-team fw-medium text-center">MEET OUR TEAM</h3>
+    <h2 class="second-title-team text-center fw-bold">The Experts Behind <span class="special-title">Mutechen</span></h2>
+    <div class="row team-group align-items-start row-gap-5 m-0">
+      <!-- team -->
+      <div class="col-md-3 member" *ngFor ="let member of team">
+        <div class="item-team z-1 position-relative d-flex align-items-center flex-column py-4 px-3 flex-wrap">
+          <div class="img-team">
+            <img class="img-member" [src]=member.img/>
+          </div>
+          <div class="member-details text-center">
+            <h3 class="member-details fw-bold">{{member.memberName}}</h3>
+            <h4 class="member-position fw-medium fs-5">{{member.position}}</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- background -->
+    <img class="position-absolute top-bg d-sma-none" src="assets/imgs/top-bg-team.svg"/>
+    <img class="position-absolute bottom-bg d-sma-none" src="assets/imgs/bottom-bg-team.svg"/>
+</section>
