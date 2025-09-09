@@ -1,24 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
-.container{
+.container {
   max-width: 1350px;
 }
-body{
+body,
+.footer-case {
   font-family: "DM Sans", sans-serif;
 }
-a, .btn, .special{
+a,
+.btn,
+.special {
   font-family: "Inter", sans-serif;
 }
-ul{
+ul {
   list-style: none;
+}
+a {
+  text-decoration: none;
 }
 :root {
   --bg-navbar: #065986;
   --bg-btn: #0086c9;
   --shadow: rgba(10, 13, 18, 0.05);
   --default-white: #fff;
-  --title-special:#0BA5EC;
-  --start-btn:#F0F9FF;
-  --color-butn:#026AA2;
+  --title-special: #0ba5ec;
+  --start-btn: #f0f9ff;
+  --color-butn: #026aa2;
   --built-bg: rgb(245, 251, 255, 1.2);
   --built-title:#181D27;
   --border-card:#E9EAEB;
@@ -28,11 +34,17 @@ ul{
   --item-boxsh: rgba(10, 13, 18, 0.10), 0 2px 4px -2px rgba(10, 13, 18, 0.06);
   --client-name:#252B37;
   --hover:#0B4A6F;
+  --link-footer:#717680;
+  --bg-contact: #fdfdfd;
+  --bg-form: #fafafa;
+  --label: #414651;
+  --input: #d5d7da;
+  --bg-check: #4caf50;
+  --border-check: #d5d7da;
 }
 .special-title {
   color: var(--title-special);
 }
-
 .main-btn {
   border-radius: 25px;
   border: 1px solid var(--bg-btn);
@@ -43,8 +55,18 @@ ul{
 
 /*----------------- PHONE MODE --------------*/
 @media screen and (max-width: 780px) {
-  html{
+  html {
     font-size: 12px;
   }
 }
 
+/*-------- belong to  our-servier component ---------*/
+.icon-service svg {
+  transition: all linear 0.2s;
+}
+.item-services:hover .icon-service svg {
+  stroke: var(--default-white);
+}
+.item-services:hover .icon-special {
+  fill: var(--default-white);
+}

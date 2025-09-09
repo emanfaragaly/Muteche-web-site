@@ -34,6 +34,11 @@
   min-height: 513px;
   border: 1px solid var(--border-card);
   background: var(--default-white);
+  transition: all linear 0.2s;
+}
+.item-services:hover {
+  background-color: var(--title-special);
+  transform: scale(1.07);
 }
 .img-service {
   max-width: 100%;
@@ -41,52 +46,49 @@
 }
 .img-service .first-img-service {
   max-width: 100%;
+  height: 100%;
 }
-.icon-srvice {
+.div-icon {
   left: 37%;
   bottom: -10%;
-  border-radius: 50px;
   background: var(--default-white);
   border-radius: 50px;
-  padding: 0.625rem;
-  max-width: 100%;
+  min-width: 100px;
+  min-height: 100px;
+  transition: all linear 0.2s;
+}
+.item-services:hover .div-icon {
+  background-color: var(--title-special);
 }
 .title-content-service {
   font-size: 1.875rem;
   line-height: 38px;
   z-index: 2;
+  transition: all linear 0.2s;
+}
+.item-services:hover .title-content-service {
+  color: var(--default-white);
 }
 .desc-content-service {
   line-height: 30px;
   color: var(--desc-service);
+  transition: all linear 0.2s;
+}
+.item-services:hover .desc-content-service {
+  color: var(--default-white);
 }
 .read-more {
   min-width: 119px;
   line-height: 24px;
 }
-.srvices-group > *:nth-child(2) .item-services {
-  max-width: 376.819px;
-  background-color: var(--title-special);
-}
-.srvices-group > *:nth-child(2) .item-services .icon-srvice {
-  background-color: var(--title-special);
-}
-.srvices-group > *:nth-child(2) .item-services h3 {
-  color: var(--default-white);
-}
-.srvices-group > *:nth-child(2) .item-services p {
-  color: var(--default-white);
-}
-.srvices-group > *:nth-child(2) .item-services a {
+.item-services:hover .read-more {
   min-width: 170px;
   background-color: var(--bg-read);
   color: var(--member-name);
 }
+
 /*----------------------------- PHONE MODE -------------------------*/
 @media screen and (max-width: 991px) {
-  /*--global--*/
-  .hero-section,
-  .about,
   .services {
     text-align: center;
   }
@@ -96,8 +98,6 @@
   .d-sma-none {
     display: none;
   }
-
-  /*--OUR SERVICES--*/
   .item-services {
     margin-left: auto;
     margin-right: auto;
@@ -108,8 +108,4 @@
   .services-btn {
     margin-top: 20px;
   }
-  .srvices-group > *:nth-child(2) .item-services {
-    max-width: 356px;
-  }
-
 }

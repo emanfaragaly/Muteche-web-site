@@ -184,8 +184,7 @@
 @media screen and (max-width: 991px) {
   /*--global--*/
   .hero-section,
-  .about,
-  .services {
+  .about{
     text-align: center;
   }
   .d-sma-inblock {

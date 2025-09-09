@@ -1,0 +1,153 @@
+<!------------------- CONTACT ---------------------------->
+<section class="contact" >
+  <div class="container">
+    <div class="row align-items-start justify-content-between row-gap-3">
+      <div class="col-md-6">
+        <div class="item-contact">
+          <h3 class="special lh-base fw-semibold fs-6 first-title-contact">
+            Contact us
+          </h3>
+          <h2 class="fw-semibold second-title-contact">
+            Chat to our friendly team
+          </h2>
+          <p class="description-contact fw-normal pb-3">
+            We’d love to hear from you. Please fill out this form.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <!--form-->
+        <form
+          class="contact-form"
+          [formGroup]="contactForm"
+          target="_blank"
+          method="post"
+          action=""
+          (ngSubmit)="onSubmit()"
+        >
+          <div class="form-content d-flex flex-column gap-4">
+            <div
+              class="name-inputs d-flex align-items-center justify-content-between"
+            >
+              <div class="first">
+                <!--first name-->
+                <label class="fw-medium" for="first-name">First name</label
+                ><br />
+                <input
+                  class="fs-6 fw-normal lh-base"
+                  type="text"
+                  id="first-name"
+                  placeholder="First name"
+                  formControlName="firstName"
+                />
+                @if (contactForm.get('firstName')?.invalid &&
+                (contactForm.get('firstName')?.dirty ||
+                contactForm.get('firstName')?.touched)) {
+                <span class="warn d-flex align-items-center">
+                  @if (contactForm.get('firstName')?.hasError('required')) { *
+                   First name is required. }
+                  @if
+                  (contactForm.get('firstName')?.hasError('pattern')) { *
+                   First name not valid. }
+                  </span>
+                }
+              </div>
+              <div class="last">
+                <!--last-name-->
+                <label class="fw-medium" for="last-name">Last name</label><br />
+                <input
+                  class="fs-6 fw-normal lh-base"
+                  type="text"
+                  id="last-name"
+                  placeholder="Last name"
+                  formControlName="lastName"
+                />
+                @if (contactForm.get('lastName')?.invalid &&
+                (contactForm.get('lastName')?.dirty ||
+                contactForm.get('lastName')?.touched)) {
+                <span class="warn d-flex align-items-center">
+                  @if (contactForm.get('lastName')?.hasError('required')) { *
+                   Last name is required. }
+                  @if (contactForm.get('lastName')?.hasError('pattern')) {
+                   * Last name not valid. }
+                </span>
+                }
+              </div>
+            </div>
+
+            <div class="email-input">
+              <!--email-->
+              <label class="fw-medium" for="user-email">Email</label><br />
+              <input
+                class="fs-6 fw-normal lh-base"
+                type="email"
+                id="user-email"
+                placeholder="you@company.com"
+                formControlName="email"
+              />
+               @if (contactForm.get('email')?.invalid &&
+                (contactForm.get('email')?.dirty ||
+                contactForm.get('email')?.touched)) {
+                <span class="warn d-flex align-items-center">
+                  @if (contactForm.get('email')?.hasError('required')) { *
+                   Email is required. }
+                  @if (contactForm.get('email')?.hasError('pattern')) {
+                   * Email not valid. }
+                </span>
+                }
+            </div>
+
+            <div class="text-area">
+              <!--textarea-->
+              <label class="fw-medium" for="message">Message</label><br />
+              <textarea
+                id="message"
+                formControlName="message"
+              ></textarea>
+              @if (contactForm.get('message')?.invalid &&
+                (contactForm.get('message')?.dirty ||
+                contactForm.get('message')?.touched)) {
+                <span class="warn d-flex align-items-center">
+                  @if (contactForm.get('message')?.hasError('required')) { *
+                   Message is required. }
+                </span>
+                  }
+            </div>
+            <!--privacy policy-->
+            <div class="privacy-policy">
+              <input
+                type="checkbox"
+                id="check"
+                formControlName="check"
+              />
+
+              <label for="check" class="check-label fw-normal fs-6 lh-base"
+                >You agree to our friendly
+                <a class="privacy fw-normal fs-6 lh-base" href="#"
+                  >privacy policy</a>.</label
+              >
+               @if (contactForm.get('check')?.invalid &&
+                (contactForm.get('check')?.dirty ||
+                contactForm.get('check')?.touched)) {
+                <span class="warn d-flex align-items-center">
+                  @if (contactForm.get('check')?.hasError('required')) { *
+                   check is required. }
+                </span>
+                  }
+            </div>
+          </div>
+          <div class="btn-submit">
+            <button
+              class="submit fs-6 fw-semibold lh-base btn main-btn btn-primary"
+              type="submit"
+              [disabled]="contactForm.invalid"
+            >
+              Send message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

@@ -10,9 +10,8 @@ describe('OurServices', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [OurServices]
-    })
-    .compileComponents();
+      imports: [OurServices],
+    }).compileComponents();
 
     fixture = TestBed.createComponent(OurServices);
     component = fixture.componentInstance;
@@ -34,11 +33,13 @@ describe('OurServices', () => {
     element.forEach((obj: DebugElement, index: number) => {
       const img = obj.query(By.css('.first-img-service'))
         .nativeElement as HTMLImageElement;
-      const icon = obj.query(By.css('.icon-srvice'))
-        .nativeElement as HTMLImageElement;
-
       const imgSrc = img.getAttribute('src');
-      const iconSrc = icon.getAttribute('src');
+
+      const iconHtml = obj.query(By.css('.icon-service'))
+        .nativeElement as HTMLElement;
+      const iconSvg = iconHtml.querySelector("svg");
+      expect(iconSvg).toBeTruthy();
+
 
       const content = obj
         .query(By.css('.content-service'))
@@ -46,7 +47,7 @@ describe('OurServices', () => {
       const expected = `${component.cards[index].title}${component.cards[index].description}${component.cards[index].link}`;
 
       expect(imgSrc).toEqual(component.cards[index].img);
-      expect(iconSrc).toEqual(component.cards[index].icon);
+      expect(iconSvg!.tagName.toLowerCase()).toBe('svg');
       expect(content).toEqual(expected);
     });
   });
