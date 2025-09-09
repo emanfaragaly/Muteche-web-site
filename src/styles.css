@@ -18,6 +18,7 @@ a {
   text-decoration: none;
 }
 :root {
+  --active-link:#7CD4FD;
   --bg-navbar: #065986;
   --bg-btn: #0086c9;
   --shadow: rgba(10, 13, 18, 0.05);
@@ -41,6 +42,7 @@ a {
   --input: #d5d7da;
   --bg-check: #4caf50;
   --border-check: #d5d7da;
+  --where-you: #E0F2FE;
 }
 .special-title {
   color: var(--title-special);

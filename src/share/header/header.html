@@ -34,64 +34,26 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-        <!--drop down-->
-        <li class="nav-item dropdown">
-          <a
-            class="nav-link fs-6 fw-semibold lh-base"
-            routerLink="/home"
-            role="button"
-            data-bs-toggle="dropdown"
-            aria-expanded="false"
-            routerLinkActive="active"
-          >
-            Home
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="21"
-              height="20"
-              viewBox="0 0 21 20"
-              fill="none"
-            >
-              <path
-                d="M5.35974 7.5L10.3597 12.5L15.3597 7.5"
-                stroke="var(--title-special)"
-                stroke-width="1.67"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </a>
-          <ul class="dropdown-menu">
-            <li>
-              <a class="dropdown-item fs-6 fw-semibold lh-base" routerLink="/"
-                >Action</a
-              >
-            </li>
-            <li><hr class="dropdown-divider" /></li>
-            <li>
-              <a class="dropdown-item fs-6 fw-semibold lh-base" routerLink="/"
-                >Another action</a
-              >
-            </li>
-            <li><hr class="dropdown-divider" /></li>
-            <li>
-              <a class="dropdown-item fs-6 fw-semibold lh-base" routerLink="/"
-                >Something else here</a
-              >
-            </li>
-          </ul>
+        <!--home-->
+        <li class="nav-item">
+          <a class="nav-link fs-6 fw-semibold lh-base"routerLink="/home"
+            routerLinkActive="active"> Home</a>
         </li>
         <!--products-->
         <li class="nav-item">
-          <a class="nav-link fs-6 fw-semibold lh-base" href="#">Products</a>
+          <a class="nav-link fs-6 fw-semibold lh-base" routerLinkActive="active" routerLink="/about-us">About us</a>
         </li>
         <!--resources-->
         <li class="nav-item">
-          <a class="nav-link fs-6 fw-semibold lh-base" href="#">Resources</a>
+          <a class="nav-link fs-6 fw-semibold lh-base" routerLinkActive="active"  routerLink="/services">Services</a>
         </li>
         <!--pricing-->
         <li class="nav-item">
-          <a class="nav-link fs-6 fw-semibold lh-base" href="#">Pricing</a>
+          <a class="nav-link fs-6 fw-semibold lh-base" routerLinkActive="active" routerLink="/contact-us">Contact us</a>
+        </li>
+        <!--cace Studies-->
+        <li class="nav-item">
+          <a class="nav-link fs-6 fw-semibold lh-base" routerLinkActive="active"  routerLink="/cace-Studies">Cace Studies</a>
         </li>
       </ul>
       <!--book button-->
