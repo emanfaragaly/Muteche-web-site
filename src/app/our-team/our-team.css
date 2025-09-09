@@ -53,7 +53,9 @@
 }
 /*----------------------------- PHONE MODE -------------------------*/
 @media screen and (max-width: 991px) {
-
+  .d-sma-none {
+    display: none;
+  }
   /*--OUR TEAM--*/
   .team-group > *:nth-child(odd) .item-team {
     flex-direction: row !important;

@@ -5,7 +5,7 @@
   background-image: url("/assets/imgs/map.svg");
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
 }
 .first-title-test {
   color: var(--bg-btn);
@@ -17,19 +17,122 @@
   color: var(--built-title);
   padding-bottom: 40px;
 }
-.next, .previous{
+.item-client {
+  max-width: 549px;
+  border-radius: 25px;
+  background: var(--default-white);
+  padding: 32px;
+  box-shadow: 0 4px 8px -2px var(--item-boxsh);
+  min-height: 100%;
+  gap: 12px;
+  transition: all linear 0.2s;
+}
+.item-client:hover {
+  background-color: var(--hover);
+}
+.img-client {
+  max-width: 100%;
+  height: 100%;
+}
+.img-client .first-img {
+  min-width: 100%;
+  height: 100%;
+}
+.img-client .second-img {
+  bottom: 0;
+  transform: translateY(40%);
+  left: 72px;
+}
+.content {
+  padding: 12px;
+  max-width: 284px;
+}
+.desc {
+  color: var(--desc-service);
+  font-size: 0.875rem;
+  line-height: 20px;
+}
+.client-name {
+  color: var(--client-name);
+  font-size: 1.25rem;
+  line-height: 30px;
+}
+.details {
+  color: var(--client-name);
+  font-size: 0.75rem;
+  line-height: 18px;
+}
+.desc,
+.client-name,
+.details {
+  transition: all linear 0.2s;
+}
+.item-client:hover .desc {
+  color: var(--default-white);
+}
+.item-client:hover .client-name {
+  color: var(--default-white);
+}
+.item-client:hover .details {
+  color: var(--default-white);
+}
+.next,
+.previous {
   border: none;
   background: transparent;
 }
-.next{
-  right: 0;
-  top:82px
+.next {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 25px;
+  border: 1px solid var(--bg-btn);
+  background: var(--bg-btn);
+  box-shadow: 0 1px 2px 0 var(--shadow);
+  right: 24px;
+  top: 82px;
 }
-.previous{
- left: 0;
-  top:82px
+.previous {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 25px;
+  border: 1px solid var(--bg-btn);
+  background: var(--bg-btn);
+  box-shadow: 0 1px 2px 0 var(--shadow);
+  left: 24px;
+  top: 82px;
 }
 .test-position {
   left: 0;
   bottom: 0;
+}
+/*----------------------------- PHONE MODE -------------------------*/
+@media screen and (max-width: 991px) {
+  .d-sma-none {
+    display: none !important;
+  }
+  .d-sma-block {
+    display: block !important;
+  }
+  .item-client {
+    align-items: center;
+    flex-direction: column;
+    max-width: 281px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .rateing {
+    flex-direction: column;
+  }
+  .small {
+    font-size: 12px;
+  }
+  .next, .previous{
+    top:50%;
+  }
+}
+@media screen and (max-width: 1265px) {
+  .rateing{
+    flex-direction: column;
+    text-align: center;
+  }
 }

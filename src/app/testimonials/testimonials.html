@@ -2,21 +2,127 @@
 <section class="testimonials position-relative">
   <div class="container">
     <!-- titles -->
-    <h3 class="first-title-test text-center fs-6 fw-semibold lh-base special">TESTIMONIALS</h3>
-    <h2 class="second-title-test text-center fw-semibold">What <span class="special-title">Our Clients</span> Say?</h2>
+    <h3 class="first-title-test text-center fs-6 fw-semibold lh-base special">
+      TESTIMONIALS
+    </h3>
+    <h2 class="second-title-test text-center fw-semibold">
+      What <span class="special-title">Our Clients</span> Say?
+    </h2>
     <!-- slider -->
-    <div class="row slider px-4 position-relative">
-      <!-- clients -->
-      <div class="col-md-5">
+    <div
+      class="row position-relative sliders align-items-center justify-content-center"
+    >
+      <div class="slide"  [class.col-12]="columns === 1"
+    [class.col-5]="columns === 2" *ngFor="let slider of currentSlide()">
+        <div
+          class="item-client d-flex align-items-center justify-content-center"
+        >
+          <div class="img-client position-relative">
+            <img [src]="slider.img" class="first-img" />
+            <img [src]="slider.icon" class="position-absolute second-img" />
+          </div>
 
+          <div class="content">
+            <!--description-->
+            <p class="fw-normal desc text-center">{{ slider.description }}</p>
+            <hr />
+            <div
+              class="d-flex align-items-center justify-content-between rateing"
+            >
+              <div class="client-details">
+                <!--client name-->
+                <h3 class="client-name fw-bold">{{ slider.clientName }}</h3>
+                <h4 class="details fw-semibold">{{ slider.details }}</h4>
+              </div>
+              <!--rating-->
+              <div class="stars d-flex">
+                <div *ngFor="let star of getStarsArray(slider.rating)">
+                  <svg
+                  [attr.fill]="star === 1 ? '#0BA5EC' : 'none'"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="17"
+                    height="17"
+                    viewBox="0 0 17 17"
+                    stroke='#0BA5EC'
+                  >
+                    <g clip-path="url(#clip0_10785_7359)">
+                      <path
+                        d="M8.66642 2.1062L10.7264 6.27953L15.3331 6.95287L11.9998 10.1995L12.7864 14.7862L8.66642 12.6195L4.54642 14.7862L5.33309 10.1995L1.99976 6.95287L6.60642 6.27953L8.66642 2.1062Z"
+                        stroke-width="2"
+
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_10785_7359">
+                        <rect
+                          width="16"
+                          height="16"
+                          fill="white"
+                          transform="translate(0.666504 0.772949)"
+                        />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <!-- navigation -->
-       <!-- next -->
-       <button type="button" class="next position-absolute"><img src="assets/imgs/next-button.svg"/></button>
-       <!-- previous -->
-       <button type="button" class="previous position-absolute"><img src="assets/imgs/previous-button.svg"/></button>
+      <!-- next -->
+      <button
+        type="button"
+        class="next position-absolute small"
+        (click)="nextButton()"
+        aria-label="next slide to What Our Clients Say?"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="21"
+          viewBox="0 0 20 21"
+          fill="none"
+        >
+          <path
+            d="M7.5 15.687L12.5 10.687L7.5 5.68701"
+            stroke="white"
+            stroke-width="1.67"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+      <!-- previous -->
+      <button
+        type="button"
+        class="previous position-absolute small"
+        (click)="prevButton()"
+        aria-label="previous slide to What Our Clients Say?"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="21"
+          viewBox="0 0 20 21"
+          fill="none"
+        >
+          <path
+            d="M12.5 15.687L7.5 10.687L12.5 5.68701"
+            stroke="white"
+            stroke-width="1.67"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
     </div>
   </div>
   <!-- background -->
-  <img class="test-position position-absolute d-sma-none" src="assets/imgs/bg-testi.svg"/>
+  <img
+    class="test-position position-absolute d-sma-none"
+    src="assets/imgs/bg-testi.svg"
+  />
 </section>
