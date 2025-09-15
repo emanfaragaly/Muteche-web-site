@@ -1,0 +1,25 @@
+<!---------------------- WHY CHOOSE US -------------------------->
+<section class="choose-us">
+  <div class="container">
+    <div class="row row-gap-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="first-item-choose">
+          <!--title-->
+          <h2 class="first-title fw-bold">Why Choose Us?</h2>
+          <!--description-->
+          <p class="first-desc fw-normal">Whether you're looking to switch to solar energy or upgrade your cable services, our sales and marketing company is here to help.</p>
+        </div>
+      </div>
+
+      <div class="items col-md-6 col-lg-4" *ngFor = "let card of whyUs">
+        <div class="second-item-choose">
+          <span class="number fw-bold">{{card.number}}</span>
+          <!--title-->
+          <h3 class="second-title fw-bold">{{card.heading}}</h3>
+          <!--description-->
+          <p class="second-desc fw-normal">{{card.description}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
