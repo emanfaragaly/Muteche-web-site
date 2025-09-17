@@ -47,6 +47,9 @@ a {
   --choose-title:#FDFDFD;
   --sec-title:#5C5C5C;
   --sec-desc:#787878;
+  --comming-title:#0B4A6F;
+  --soon-title:#E0F2FE;
+  --bg-comming: #b9e6fe;
 }
 .special-title {
   color: var(--title-special);
