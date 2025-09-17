@@ -54,7 +54,7 @@ describe('Contact', () => {
 
     email?.setValue('emailAddress');
     expect(email?.valid).toBeFalse();
-    expect(email?.errors!['pattern']).toBeTruthy();
+    expect(email?.errors!['email']).toBeTruthy();
 
     email?.setValue('user@test.com');
     expect(email?.valid).toBeTrue();

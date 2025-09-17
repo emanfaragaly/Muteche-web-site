@@ -1,5 +1,5 @@
 <!------------------- CONTACT ---------------------------->
-<section class="contact" >
+<section class="contact">
   <div class="container">
     <div class="row align-items-start justify-content-between row-gap-3">
       <div class="col-md-6">
@@ -41,17 +41,12 @@
                   placeholder="First name"
                   formControlName="firstName"
                 />
-                @if (contactForm.get('firstName')?.invalid &&
-                (contactForm.get('firstName')?.dirty ||
-                contactForm.get('firstName')?.touched)) {
-                <span class="warn d-flex align-items-center">
-                  @if (contactForm.get('firstName')?.hasError('required')) { *
-                   First name is required. }
-                  @if
-                  (contactForm.get('firstName')?.hasError('pattern')) { *
-                   First name not valid. }
-                  </span>
-                }
+                <span
+                  class="warn d-flex align-items-center"
+                  *ngIf="contactForm.get('firstName')?.touched"
+                >
+                  {{ getErrorMessage("firstName") }}
+                </span>
               </div>
               <div class="last">
                 <!--last-name-->
@@ -63,16 +58,12 @@
                   placeholder="Last name"
                   formControlName="lastName"
                 />
-                @if (contactForm.get('lastName')?.invalid &&
-                (contactForm.get('lastName')?.dirty ||
-                contactForm.get('lastName')?.touched)) {
-                <span class="warn d-flex align-items-center">
-                  @if (contactForm.get('lastName')?.hasError('required')) { *
-                   Last name is required. }
-                  @if (contactForm.get('lastName')?.hasError('pattern')) {
-                   * Last name not valid. }
+               <span
+                  class="warn d-flex align-items-center"
+                  *ngIf="contactForm.get('lastName')?.touched"
+                >
+                  {{ getErrorMessage("lastName") }}
                 </span>
-                }
               </div>
             </div>
 
@@ -86,55 +77,41 @@
                 placeholder="you@company.com"
                 formControlName="email"
               />
-               @if (contactForm.get('email')?.invalid &&
-                (contactForm.get('email')?.dirty ||
-                contactForm.get('email')?.touched)) {
-                <span class="warn d-flex align-items-center">
-                  @if (contactForm.get('email')?.hasError('required')) { *
-                   Email is required. }
-                  @if (contactForm.get('email')?.hasError('pattern')) {
-                   * Email not valid. }
+             <span
+                  class="warn d-flex align-items-center"
+                  *ngIf="contactForm.get('email')?.touched"
+                >
+                  {{ getErrorMessage("email") }}
                 </span>
-                }
             </div>
 
             <div class="text-area">
               <!--textarea-->
               <label class="fw-medium" for="message">Message</label><br />
-              <textarea
-                id="message"
-                formControlName="message"
-              ></textarea>
-              @if (contactForm.get('message')?.invalid &&
-                (contactForm.get('message')?.dirty ||
-                contactForm.get('message')?.touched)) {
-                <span class="warn d-flex align-items-center">
-                  @if (contactForm.get('message')?.hasError('required')) { *
-                   Message is required. }
+              <textarea id="message" formControlName="message"></textarea>
+              <span
+                  class="warn d-flex align-items-center"
+                  *ngIf="contactForm.get('message')?.touched"
+                >
+                  {{ getErrorMessage("message") }}
                 </span>
-                  }
             </div>
             <!--privacy policy-->
             <div class="privacy-policy">
-              <input
-                type="checkbox"
-                id="check"
-                formControlName="check"
-              />
+              <input type="checkbox" id="check" formControlName="check" />
 
               <label for="check" class="check-label fw-normal fs-6 lh-base"
                 >You agree to our friendly
                 <a class="privacy fw-normal fs-6 lh-base" href="#"
-                  >privacy policy</a>.</label
+                  >privacy policy</a
+                >.</label
               >
-               @if (contactForm.get('check')?.invalid &&
-                (contactForm.get('check')?.dirty ||
-                contactForm.get('check')?.touched)) {
-                <span class="warn d-flex align-items-center">
-                  @if (contactForm.get('check')?.hasError('required')) { *
-                   check is required. }
+              <span
+                  class="warn d-flex align-items-center"
+                  *ngIf="contactForm.get('check')?.dirty"
+                >
+                  {{ getErrorMessage("check") }}
                 </span>
-                  }
             </div>
           </div>
           <div class="btn-submit">
