@@ -46,8 +46,7 @@
                 />
                 <span
                   class="warn d-flex align-items-center"
-                  *ngIf="contactForm.get('firstName')?.touched"
-                >
+                  *ngIf="contactForm.get('firstName')?.touched">
                   {{ getErrorMessage("firstName") }}
                 </span>
               </div>
@@ -61,10 +60,9 @@
                   placeholder="Last name"
                   formControlName="lastName"
                 />
-               <span
+                <span
                   class="warn d-flex align-items-center"
-                  *ngIf="contactForm.get('lastName')?.touched"
-                >
+                  *ngIf="contactForm.get('lastName')?.touched">
                   {{ getErrorMessage("lastName") }}
                 </span>
               </div>
@@ -80,12 +78,11 @@
                 placeholder="you@company.com"
                 formControlName="email"
               />
-             <span
-                  class="warn d-flex align-items-center"
-                  *ngIf="contactForm.get('email')?.touched"
-                >
-                  {{ getErrorMessage("email") }}
-                </span>
+              <span
+                class="warn d-flex align-items-center"
+                *ngIf="contactForm.get('email')?.touched">
+                {{ getErrorMessage("email") }}
+              </span>
             </div>
 
             <div class="text-area">
@@ -93,11 +90,10 @@
               <label class="fw-medium" for="message">Message</label><br />
               <textarea id="message" formControlName="message"></textarea>
               <span
-                  class="warn d-flex align-items-center"
-                  *ngIf="contactForm.get('message')?.touched"
-                >
-                  {{ getErrorMessage("message") }}
-                </span>
+                class="warn d-flex align-items-center"
+                *ngIf="contactForm.get('message')?.touched">
+                {{ getErrorMessage("message") }}
+              </span>
             </div>
             <!--privacy policy-->
             <div class="privacy-policy">
@@ -110,11 +106,10 @@
                 >.</label
               >
               <span
-                  class="warn d-flex align-items-center"
-                  *ngIf="contactForm.get('check')?.dirty"
-                >
-                  {{ getErrorMessage("check") }}
-                </span>
+                class="warn d-flex align-items-center"
+                *ngIf="contactForm.get('check')?.dirty">
+                {{ getErrorMessage("check") }}
+              </span>
             </div>
           </div>
           <div class="btn-submit">
@@ -131,18 +126,30 @@
     </div>
   </div>
   <!--images-->
-  <img class="position-absolute word d-sma-none" src="assets/imgs/contact-us-word.svg" />
+  <img
+    class="position-absolute word d-sma-none"
+    src="assets/imgs/contact-us-word.svg"
+  />
   <img
     class="position-absolute ellipse-down d-sma-none"
     src="assets/imgs/ellipse-down.svg"
   />
-  <img class="position-absolute ellipse-up d-sma-none" src="assets/imgs/ellipse-up.svg" />
+  <img
+    class="position-absolute ellipse-up d-sma-none"
+    src="assets/imgs/ellipse-up.svg"
+  />
 
   <!-------------------- PHONE MODE ------------------------>
-  <img class="position-absolute contact-word  d-none d-sma-block" src="assets/imgs/contact-us-phone.svg" />
   <img
-    class="position-absolute ellipse-right  d-none d-sma-block"
+    class="position-absolute contact-word d-none d-sma-block"
+    src="assets/imgs/contact-us-phone.svg"
+  />
+  <img
+    class="position-absolute ellipse-right d-none d-sma-block"
     src="assets/imgs/ellipse-right.svg"
   />
-  <img class="position-absolute ellipse-right-up d-none d-sma-block" src="assets/imgs/ellipse-right-up.svg" />
+  <img
+    class="position-absolute ellipse-right-up d-none d-sma-block"
+    src="assets/imgs/ellipse-right-up.svg"
+  />
 </section>
