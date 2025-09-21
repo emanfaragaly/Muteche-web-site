@@ -50,6 +50,7 @@ a {
   --comming-title:#0B4A6F;
   --soon-title:#E0F2FE;
   --bg-comming: #b9e6fe;
+
 }
 .special-title {
   color: var(--title-special);

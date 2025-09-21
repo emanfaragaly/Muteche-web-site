@@ -1,15 +1,18 @@
 <!------------------- CONTACT ---------------------------->
-<section class="contact">
+<section [ngClass]="theme" class="position-relative">
   <div class="container">
     <div class="row align-items-start justify-content-between row-gap-3">
       <div class="col-md-6">
-        <div class="item-contact">
+        <div class="item-contact position-relative">
+          <!--title-->
           <h3 class="special lh-base fw-semibold fs-6 first-title-contact">
             Contact us
           </h3>
+          <!--title-->
           <h2 class="fw-semibold second-title-contact">
-            Chat to our friendly team
+            Chat with our friendly team
           </h2>
+          <!--description-->
           <p class="description-contact fw-normal pb-3">
             We’d love to hear from you. Please fill out this form.
           </p>
@@ -19,7 +22,7 @@
       <div class="col-md-6">
         <!--form-->
         <form
-          class="contact-form"
+          class="contact-form position-relative"
           [formGroup]="contactForm"
           target="_blank"
           method="post"
@@ -127,4 +130,19 @@
       </div>
     </div>
   </div>
+  <!--images-->
+  <img class="position-absolute word d-sma-none" src="assets/imgs/contact-us-word.svg" />
+  <img
+    class="position-absolute ellipse-down d-sma-none"
+    src="assets/imgs/ellipse-down.svg"
+  />
+  <img class="position-absolute ellipse-up d-sma-none" src="assets/imgs/ellipse-up.svg" />
+
+  <!-------------------- PHONE MODE ------------------------>
+  <img class="position-absolute contact-word  d-none d-sma-block" src="assets/imgs/contact-us-phone.svg" />
+  <img
+    class="position-absolute ellipse-right  d-none d-sma-block"
+    src="assets/imgs/ellipse-right.svg"
+  />
+  <img class="position-absolute ellipse-right-up d-none d-sma-block" src="assets/imgs/ellipse-right-up.svg" />
 </section>

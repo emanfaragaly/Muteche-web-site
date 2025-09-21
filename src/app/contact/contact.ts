@@ -1,6 +1,6 @@
-import {  NgIf } from '@angular/common';
+import {  CommonModule, NgIf } from '@angular/common';
 import { HttpClient, HttpClientModule } from '@angular/common/http';
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import {
   FormControl,
   FormGroup,
@@ -13,12 +13,13 @@ import { environment } from '../../environments/environment';
 @Component({
   selector: 'app-contact',
   standalone: true,
-  imports: [ReactiveFormsModule, HttpClientModule,NgIf],
+  imports: [ReactiveFormsModule, HttpClientModule,NgIf,CommonModule],
   templateUrl: './contact.html',
   styleUrl: './contact.css',
 })
 export class Contact {
-  contactForm = new FormGroup({
+   @Input() theme: 'home' | 'contact' = 'home';
+    contactForm = new FormGroup({
     firstName: new FormControl('', [
       Validators.required,
       Validators.pattern(/^[a-zA-Z]+$/),

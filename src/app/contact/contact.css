@@ -1,11 +1,20 @@
-.contact {
+.home {
   background: var(--bg-contact);
   padding-top: 96px;
   padding-bottom: 96px;
 }
-.contact .row {
+.contact {
+  background: var(--bg-form);
+}
+.home .row {
   padding-left: 32px;
   padding-right: 32px;
+}
+.contact .row {
+  padding: 96px 32px 96px 32px;
+}
+.item-contact {
+  z-index: 1;
 }
 .first-title-contact {
   color: var(--member-name);
@@ -21,21 +30,15 @@
   font-size: 1.25rem;
   line-height: 30px;
 }
-.tilte-email {
-  color: var(--built-title);
-  font-size: 1.25rem;
-  line-height: 30px;
-}
-.desc-email {
-  color: var(--desc-service);
-}
-.link {
-  color: var(--member-name);
-}
 .contact-form {
   padding: 40px 48px;
   border-radius: 16px;
   background: var(--bg-form);
+  z-index: 1;
+  max-width: 576px;
+}
+.contact .contact-form {
+  border: 1px solid var(--border-check);
 }
 .form-content {
   max-width: 480px;
@@ -120,6 +123,23 @@ label {
   color: red;
   font-size: 10px;
 }
+.home .word,
+.home .ellipse-down,
+.home .ellipse-up {
+  display: none;
+}
+.contact .word {
+  top: 20px;
+  left: 0;
+}
+.contact .ellipse-down {
+  bottom: 0;
+  left: 610px;
+}
+.contact .ellipse-up {
+  bottom: 19px;
+  left: 534px;
+}
 /*---------------------------- PHONE MODE -----------------------*/
 @media screen and (max-width: 1221px) {
   .name-inputs {
@@ -136,7 +156,32 @@ label {
   }
 }
 @media screen and (max-width: 991px) {
-  .form-content{
+  .d-sma-none {
+    display: none;
+  }
+  .d-sma-block {
+    display: block !important;
+  }
+  .contact .contact-word {
+    top: 20px;
+    left: 0;
+  }
+  .contact .ellipse-right {
+    right: 0;
+    bottom: 0;
+  }
+  .contact .ellipse-right-up {
+    right: 21px;
+    bottom: 20px;
+  }
+
+  .home .contact-word,
+  .home .ellipse-right,
+  .home .ellipse-right-up {
+    display: none !important;
+  }
+  .form-content,
+  .contact-form {
     margin-left: auto;
     margin-right: auto;
   }

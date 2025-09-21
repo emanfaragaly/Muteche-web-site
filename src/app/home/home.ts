@@ -14,7 +14,7 @@ import { Contact } from '../contact/contact';
 })
 export class Home {
   goToContact() {
-    const element = document.querySelector('.contact');
+    const element = document.querySelector('.home');
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }

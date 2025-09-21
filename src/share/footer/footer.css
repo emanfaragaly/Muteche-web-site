@@ -58,11 +58,14 @@ p {
     max-width: 155.5px;
     gap: 12px;
   }
+  .bottom-footer p {
+    text-align: center;
+  }
 }
 @media screen and (max-width: 375px) {
-.footer-list{
-  max-width: 155px;
-  margin-left: auto;
-  margin-right: auto;
-}
+  .footer-list {
+    max-width: 155px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }

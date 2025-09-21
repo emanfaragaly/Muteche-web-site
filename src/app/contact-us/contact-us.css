@@ -1,0 +1,14 @@
+.contact-us-item{
+  max-width: 100%;
+  height: 100%;
+}
+.img-contact{
+  width: 100%;
+  height: 100%;
+}
+/*---------------- PHONE MODE -------------*/
+@media screen and (max-width: 991px) {
+  .contact-us-item{
+    padding-top: 80px;
+  }
+}
