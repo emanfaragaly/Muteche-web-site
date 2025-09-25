@@ -9,7 +9,7 @@
   padding-top: 186px;
   padding-bottom: 143px;
   gap: 64px;
-  max-width: 703px;
+  max-width: 100%;
 }
 .title-soon {
   font-size: 3rem;
@@ -33,13 +33,13 @@
   font-size: 8rem;
   line-height: 100%;
   letter-spacing: -2.56px;
-  max-width: 100%;
 }
 .second-desc {
   color: var(--bg-navbar);
   font-size: 4.5rem;
   line-height: 90px;
   letter-spacing: -1.44px;
+  text-align: center;
 }
 .lamp {
   right: 33px;
@@ -54,6 +54,11 @@
 @media screen and (max-width: 1170px) {
  .d-sma-none{
   display: none;
+ }
+}
+@media screen and (max-width: 508px) {
+  .first-desc{
+  font-size: 6rem;
  }
 }
 
