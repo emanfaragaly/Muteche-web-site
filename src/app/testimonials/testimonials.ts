@@ -14,7 +14,7 @@ export class Testimonials {
   dataArray = [
     {
       img: 'assets/imgs/client.svg',
-      icon: 'assets/imgs/quot.svg',
+      icon: 'assets/imgs/quot.png',
       description:
         'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
       clientName: 'Yasser Labib',
@@ -23,7 +23,7 @@ export class Testimonials {
     },
     {
       img: 'assets/imgs/client.svg',
-      icon: 'assets/imgs/quot.svg',
+      icon: 'assets/imgs/quot.png',
       description:
         'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
       clientName: 'Yasser Labib',

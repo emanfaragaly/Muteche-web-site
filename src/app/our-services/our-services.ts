@@ -14,7 +14,7 @@ export class OurServices {
 
   cards = [
     {
-      img: 'assets/imgs/web-developer.svg',
+      img: 'assets/imgs/web-developer.jpg',
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"  stroke="#181D27" fill="none" >
   <path d="M39.6641 45.375V48.125C39.6641 49.6437 38.4328 50.875 36.9141 50.875H27.0857C25.5669 50.875 24.3357 49.6437 24.3357 48.125V45.375"  stroke-width="2.75" stroke-miterlimit="10" stroke-linejoin="round"/>
   <path d="M60.125 45.375V12.625C60.125 9.86363 57.8864 7.625 55.125 7.625H8.875C6.11363 7.625 3.875 9.86363 3.875 12.625V45.375"  stroke-width="2.75" stroke-miterlimit="10" stroke-linejoin="round"/>
@@ -33,7 +33,7 @@ export class OurServices {
       link: 'Read more',
     },
     {
-      img: 'assets/imgs/ui-ux.svg',
+      img: 'assets/imgs/ui-ux.jpg',
       icon: `<svg xmlns="http://www.w3.org/2000/svg" class="icon-special" width="64" height="64" viewBox="0 0 64 64" >
   <g clip-path="url(#clip0_11656_14242)">
     <path d="M62.6216 14.4079H50.9681C50.2088 14.4079 49.5933 13.7924 49.5933 13.0331V1.37792C49.5933 0.618618 50.2088 0.00305176 50.9681 0.00305176H62.6216C63.3809 0.00305176 63.9965 0.618618 63.9965 1.37792V13.0331C63.9965 13.7924 63.3809 14.4079 62.6216 14.4079ZM52.343 11.6582H61.2468V2.75279H52.343V11.6582Z" />
@@ -55,7 +55,7 @@ export class OurServices {
       link: 'Read more',
     },
     {
-      img: 'assets/imgs/software-service.svg',
+      img: 'assets/imgs/software-service.jpg',
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke="#181D27" fill="none" >
   <g clip-path="url(#clip0_11656_14182)">
     <path d="M53.667 45.8284H30.625"  stroke-width="2.75" stroke-miterlimit="10" stroke-linejoin="round"/>

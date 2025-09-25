@@ -1,7 +1,7 @@
 /*----------------- HERO SECTION ------------------*/
 .hero-section {
   min-height: 100vh;
-  background-image: url("/assets/imgs/bg-hero.svg");
+  background-image: url("/assets/imgs/bg-hero.jpg");
   background-repeat: no-repeat;
   background-position: top;
   background-size: cover;
@@ -97,9 +97,10 @@
 }
 .img-about-mutche {
   min-height: 100%;
+  width: 100%;
 }
 .img-about-mutchen img {
-  max-width: 100%;
+  width: 100%;
   height: 402px;
   display: block;
 }
@@ -145,7 +146,7 @@
 .in-touch {
   padding-top: 64px;
   padding-bottom: 64px;
-  background-image: url("/assets/imgs/bg-project-in-mind.svg");
+  background-image: url("/assets/imgs/bg-project-in-mind.jpg");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
