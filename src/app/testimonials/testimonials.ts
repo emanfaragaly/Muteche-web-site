@@ -13,22 +13,22 @@ export class Testimonials {
 
   dataArray = [
     {
-      img: 'assets/imgs/client.svg',
-      icon: 'assets/imgs/quot.png',
+      img: '',
+      icon: '',
       description:
-        'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
-      clientName: 'Yasser Labib',
-      details: 'CEO at Zeena StorZ',
-      rating: 5,
+        ' ',
+      clientName: '',
+      details: '',
+      rating: 0,
     },
     {
-      img: 'assets/imgs/client.svg',
-      icon: 'assets/imgs/quot.png',
+      img: '',
+      icon: '',
       description:
-        'Lorem Ipsum is simply dummy text of the printing and typesetting industry. ',
-      clientName: 'Yasser Labib',
-      details: 'CEO at Zeena StorZ',
-      rating: 5,
+        '',
+      clientName: '',
+      details: '',
+      rating: 0,
     },
   ];
 

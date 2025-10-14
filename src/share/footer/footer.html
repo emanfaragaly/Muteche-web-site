@@ -5,10 +5,11 @@
     <div class="top-footer d-flex flex-column align-items-center">
       <!--logo-->
       <div class="logo">
-        <a href="#"><img src="assets/imgs/logo-footer.svg" alt="logo" /></a>
+        <a routerLink="/home"><img src="assets/imgs/logo-footer.svg" alt="logo" /></a>
       </div>
       <!--links-->
-      <ul class="footer-list d-flex align-items-center flex-wrap text-center p-0 mb-0">
+      <!--display none untile compelet update -->
+      <ul class="footer-list d-flex align-items-center flex-wrap text-center p-0 mb-0 d-none">
         <div class="first-item d-flex align-items-center">
           <li>
             <a class="fw-semibold fs-6 link-top-footer" href="#">Overview</a>
@@ -34,15 +35,17 @@
     </div>
     <hr>
     <!--bottom footer-->
+    <!-- fix justify-content to be justify-content-between when update finish-->
     <div
-      class="bottom-footer d-flex align-items-center justify-content-between flex-wrap"
+      class="bottom-footer d-flex align-items-center justify-content-center flex-wrap"
     >
       <!--description-->
       <p class="fw-normal fs-6 footer-case order-sma-2">
         © 2025 Mutechen web solutions . All rights reserved.
       </p>
       <!--links-->
-      <ul class="bottom-footer-list d-flex align-items-center order-sma-1 p-0">
+      <!--display none untile compelet update -->
+      <ul class="bottom-footer-list d-flex align-items-center order-sma-1 p-0 d-none">
         <li>
           <a href="#" class="fw-normal fs-6 link-bottom-footer footer-case"
             >Terms</a
